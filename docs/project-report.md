@@ -4,14 +4,14 @@ Report date: **2026-12-02**. Curriculum: Level 4 — Full-Stack Engineering. Pro
 
 ## Delivery status
 
-**PARTIAL — all local verification passed; source publication and matching remote CI pending.** Do not mark the project Implemented until its source release is verified. Personal learning remains pending; the project is not Completed.
+**Implemented — PASS for local verification and the published application release.** At this application-release checkpoint, portfolio and master index integration were pending; subsequent synchronization is tracked separately in the consolidated batch report. Personal learning remains pending, and the project is not Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended source destination | `davidkairu1999/032-job-application-tracker`; publication pending |
-| Verified application commit | Pending |
-| Matching successful workflow | Pending |
-| Portfolio/index synchronization | Pending; tracked separately in the consolidated batch report |
+| Public source repository | [davidkairu1999/032-job-application-tracker](https://github.com/davidkairu1999/032-job-application-tracker), authorized ownership and public visibility verified |
+| Verified application commit | [`8d22543137e30a895a391aff7777e4bd6268f9c5`](https://github.com/davidkairu1999/032-job-application-tracker/commit/8d22543137e30a895a391aff7777e4bd6268f9c5) |
+| Matching successful workflow | [Full-stack verification — run 46946016521](https://github.com/davidkairu1999/032-job-application-tracker/actions/runs/46946016521) |
+| Portfolio/index synchronization | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Documentation review / personal walkthrough / independent change | Pending |
 
 ## Application scope and architecture
@@ -33,9 +33,9 @@ See [architecture](architecture.md) for the exact lifecycle policy, date semanti
 | Frontend install/lint/type/build/audit | `npm ci`, ESLint, strict TypeScript and production build passed; npm audit reported zero vulnerabilities |
 | Real full-stack browser workflows | Seven tests passed in 8.2 seconds against the actual backend and SQLite database |
 | Responsive/accessibility/screenshots | No document overflow, zero configured axe violations and keyboard checks passed at 375/768/1440px; actual screenshots captured and visually reviewed |
-| Source publication and matching CI | Pending |
+| Source publication and matching CI | Application commit `8d22543137e30a895a391aff7777e4bd6268f9c5` verified with successful matching run 46946016521; all 53 published file blobs matched local source/screenshots |
 
-The [verification record](verification.md) reports measured coverage scope, audit findings and installed-package operations. Backend tests include synchronized competing status requests, injected history-write failures, URL/date negatives, boundary filters and foreign database/path preservation. CLI code is included in the coverage denominator but exercised separately from the unit suite. Frontend component tests use controlled responses; the browser suite proves successful API/database interactions separately. Publication remains pending.
+The [verification record](verification.md) reports measured coverage scope, audit findings and installed-package operations. Backend tests include synchronized competing status requests, injected history-write failures, URL/date negatives, boundary filters and foreign database/path preservation. CLI code is included in the coverage denominator but exercised separately from the unit suite. Frontend component tests use controlled responses; the browser suite proves successful API/database interactions separately. The successful matching remote workflow logs confirm the test, audit, package and installed-wheel checks. See the [release checkpoint](release.md) for immutable source and workflow links.
 
 ## Documentation and demonstration
 
@@ -55,8 +55,10 @@ The [verification record](verification.md) reports measured coverage scope, audi
 
 Personal documentation review, code walkthrough and independent practice remain pending. The reserved challenge is to **add follow-up completion and overdue filtering with persistent event history**. It remains unimplemented.
 
-Draft résumé evidence, subject to personal review and source release verification:
+Draft résumé evidence, subject to personal review:
 
 > Built a React/TypeScript and FastAPI job tracker with SQLite persistence, atomic status history and consistent follow-up filtering; verified 110 backend tests, 31 frontend tests, seven real full-stack browser tests and installed-package restart persistence.
 
 This describes verified implementation work. It does not claim that the learner independently authored every change, completed the reserved challenge or achieved personal mastery.
+
+The final published SHA and matching workflow for this subsequent documentation-only checkpoint will be recorded in the consolidated batch report after that checkpoint is committed, pushed and verified. The application SHA above is not represented as the final documentation revision.

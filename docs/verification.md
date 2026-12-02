@@ -1,6 +1,6 @@
 # Verification record
 
-Record date: **2026-12-02**. **All local verification passed.** Source publication and matching remote CI remain pending. Tests use synthetic records and isolated databases.
+Record date: **2026-12-02**. **PASS — local verification and the published application release.** Public ownership, published source and matching successful remote CI were verified for the application commit below. Tests use synthetic records and isolated databases. At this application-release checkpoint, portfolio and master index synchronization were pending; subsequent integration is tracked separately in the consolidated batch report.
 
 ## Required local checks
 
@@ -58,9 +58,11 @@ Generated coverage, audit, browser and package outputs support the recorded resu
 
 | Evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit | Pending |
-| Matching successful GitHub Actions run | Pending |
-| Portfolio and master index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/032-job-application-tracker](https://github.com/davidkairu1999/032-job-application-tracker), authorized ownership and public visibility verified |
+| Verified application commit | [`8d22543137e30a895a391aff7777e4bd6268f9c5`](https://github.com/davidkairu1999/032-job-application-tracker/commit/8d22543137e30a895a391aff7777e4bd6268f9c5) |
+| Matching successful GitHub Actions run | [Full-stack verification — run 46946016521](https://github.com/davidkairu1999/032-job-application-tracker/actions/runs/46946016521), `workflow_dispatch` at the verified application commit |
+| Portfolio and master index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+The successful matching run's logs confirm 110 backend tests, 31 frontend tests, seven browser tests, dependency audits, package builds and installed-wheel checks. All 53 published file blobs matched local source and screenshots, and the working tree was clean and synchronized at the application checkpoint. See [release checkpoint](release.md) for the distinction between that immutable application revision and the later documentation-only checkpoint.
 
 Personal documentation review, walkthrough and independent practice remain pending.

@@ -2,6 +2,8 @@
 
 This application uses a real local API and SQLite database. All companies, positions, notes and dates are fictional. No public full-stack demonstration is claimed.
 
+**Implemented; local demonstration verified.** The [immutable public application source](https://github.com/davidkairu1999/032-job-application-tracker/tree/8d22543137e30a895a391aff7777e4bd6268f9c5) has a [matching successful full-stack workflow](https://github.com/davidkairu1999/032-job-application-tracker/actions/runs/46946016521). See [release checkpoint](release.md). At this application-release checkpoint, portfolio and master index integration were pending; subsequent synchronization is tracked separately in the consolidated batch report.
+
 ## Start
 
 Follow the [README installation](../README.md#install-and-run), then run from the repository root:

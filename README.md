@@ -2,7 +2,7 @@
 
 Project 032 of Project 100, Level 4 — Full-Stack Engineering. A local React/TypeScript and FastAPI application for managing fictional job opportunities, application status history and follow-up dates in SQLite.
 
-Local verification passed: 110 backend tests, 31 frontend tests and seven real full-stack browser tests. Source publication and matching remote CI are pending. Personal documentation review, walkthrough and independent practice remain pending.
+Local verification passed: 110 backend tests, 31 frontend tests and seven real full-stack browser tests. The application source is published with matching successful CI; see the [release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending.
 
 ## Install and run
 
